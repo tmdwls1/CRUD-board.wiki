@@ -1,0 +1,1 @@
+어노테이션 인식 오류로 인텔레제이 설정 빌드 도구 intelliJ IDEA  -> Gradle로 변경 
