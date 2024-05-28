@@ -1,10 +1,10 @@
 # 개발 환경 
-IDEA: IntelliJ 
-언어: java, html/css/js 
-프레임워크: 스프링 부트 
-라이브러리: Spring Data Jpa , thymeleaf , lombook 
-DB: MySQL 
-서버 : Tomcat 
+* IDEA: IntelliJ 
+* 언어: java, html/css/js 
+* 프레임워크: 스프링 부트 
+* 라이브러리: Spring Data Jpa , thymeleaf , lombook 
+* DB: MySQL 
+* 서버 : Tomcat 
 
 # 프로젝트 구성
 디렉토리 구성 
