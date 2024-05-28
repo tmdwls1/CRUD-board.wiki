@@ -2,7 +2,7 @@
 * IDEA: IntelliJ 
 * 언어: java, html/css/js 
 * 프레임워크: 스프링 부트 
-* 라이브러리: Spring Data Jpa , thymeleaf , lombook 
+* 라이브러리: Spring Data Jpa , thymeleaf 
 * DB: MySQL 
 * 서버 : Tomcat 
 
