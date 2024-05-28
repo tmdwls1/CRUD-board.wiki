@@ -17,7 +17,6 @@
 
 ## 클래스 다이어그램 
 
-![image](https://github.com/tmdwls1/CRUD-board/assets/92311164/c1606086-2dd3-4edc-bfb2-935f3be02a7d)
-
+<img src="https://github.com/tmdwls1/CRUD-board/assets/92311164/c1606086-2dd3-4edc-bfb2-935f3be02a7d" width="500px" height="500px"/>
 
 
