@@ -9,7 +9,7 @@
 # 프로젝트 구성
 ## 디렉토리 구성 
 
-<img src="https://github.com/tmdwls1/CRUD-board/assets/92311164/69830d85-42d7-483b-8ee0-f3a9f2f759dc" width="500px" height="200px"/>
+<img src="https://github.com/tmdwls1/CRUD-board/assets/92311164/69830d85-42d7-483b-8ee0-f3a9f2f759dc" width="300px" height="200px"/>
 
 ## DB구성 
 ![image](https://github.com/tmdwls1/CRUD-board/assets/92311164/ca200bd7-4edb-49d0-996d-54e025222893)
